@@ -1,0 +1,382 @@
+{
+  "placeholderImages": [
+    {
+      "id": "profile",
+      "description": "Profile picture of Mahmoud Hassani",
+      "imageUrl": "/profile.png",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "project_portfolio",
+      "description": "Screenshot of Mahmoud Al-Hasani Portfolio project",
+      "imageUrl": "/project/p1.png",
+      "imageHint": "portfolio website"
+    },
+    {
+      "id": "project_wethaqq",
+      "description": "Screenshot of Wethaqq project",
+      "imageUrl": "/project/p11.png",
+      "imageHint": "document verification"
+    },
+    {
+      "id": "project1",
+      "description": "Screenshot of Aduai project",
+      "imageUrl": "/project/p12.png",
+      "imageHint": "AI education"
+    },
+    {
+      "id": "project2",
+      "description": "Screenshot of Nabd Jawhar project",
+      "imageUrl": "/project/p3.png",
+      "imageHint": "home healthcare"
+    },
+    {
+      "id": "project3",
+      "description": "Screenshot of Abaad Institute project",
+      "imageUrl": "/project/p2.png",
+      "imageHint": "education website"
+    },
+    {
+      "id": "project4",
+      "description": "Screenshot of Saqia Charity project",
+      "imageUrl": "/project/p9.png",
+      "imageHint": "charity website"
+    },
+    {
+      "id": "project5",
+      "description": "Screenshot of Organization Developer project",
+      "imageUrl": "/project/p6.png",
+      "imageHint": "student projects"
+    },
+    {
+      "id": "project6",
+      "description": "Screenshot of Everest project",
+      "imageUrl": "/project/p4.png",
+      "imageHint": "corporate site"
+    },
+    {
+      "id": "project7",
+      "description": "Screenshot of Bashaib E-commerce project",
+      "imageUrl": "/project/p5.png",
+      "imageHint": "motorcycle shop"
+    },
+    {
+      "id": "project8",
+      "description": "Screenshot of Fioncah E-commerce project",
+      "imageUrl": "/project/p7.png",
+      "imageHint": "women accessories"
+    },
+    {
+      "id": "project9",
+      "description": "Screenshot of Sakina Islamic Site project",
+      "imageUrl": "/project/p10.png",
+      "imageHint": "islamic book"
+    },
+    {
+      "id": "project10",
+      "description": "Screenshot of Omqi Mobile App project",
+      "imageUrl": "/project/p8.png",
+      "imageHint": "finance mobile"
+    },
+    {
+      "id": "cert_ai_1",
+      "description": "Certificate for Elements of AI",
+      "imageUrl": "/cert/2.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_ai_2",
+      "description": "Certificate for AI for Everyone (AI4E)",
+      "imageUrl": "/cert/12.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_ai_3",
+      "description": "Certificate for One Million Prompters Initiative",
+      "imageUrl": "/cert/15.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_ai_4",
+      "description": "Certificate for Git up with Git and Github",
+      "imageUrl": "/cert/13.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_dev_1",
+      "description": "Certificate for Introduction to C++",
+      "imageUrl": "/cert/18.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_dev_2",
+      "description": "Certificate for Full HTML in Arabic",
+      "imageUrl": "/cert/16.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_dev_3",
+      "description": "Certificate for Digital Transformation & Tech Future",
+      "imageUrl": "/cert/29.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_cyber_1",
+      "description": "Certificate for Malware Analysis Fundamentals",
+      "imageUrl": "/cert/20.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_cyber_2",
+      "description": "Certificate for Cybersecurity Awareness",
+      "imageUrl": "/cert/21.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_cyber_3",
+      "description": "Certificate for Introduction to Networks",
+      "imageUrl": "/cert/19.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_cyber_4",
+      "description": "Certificate for Cybercrime",
+      "imageUrl": "/cert/10.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_admin_1",
+      "description": "Certificate for Career Essentials in System Administration",
+      "imageUrl": "/cert/3.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_admin_2",
+      "description": "Certificate for ICDL Base",
+      "imageUrl": "/cert/8.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_admin_3",
+      "description": "Certificate for Computer Essentials (ICDL Component)",
+      "imageUrl": "/cert/32.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_admin_4",
+      "description": "Certificate for Microsoft Advanced Excel Quiz",
+      "imageUrl": "/cert/11.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_admin_5",
+      "description": "Certificate for Google Admin Console - Level 1",
+      "imageUrl": "/cert/33.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_admin_6",
+      "description": "Certificate for Google Drive Intro (Level 1)",
+      "imageUrl": "/cert/7.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_admin_7",
+      "description": "Certificate for Google Sites Intro (Level 1)",
+      "imageUrl": "/cert/30.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_admin_8",
+      "description": "Certificate for PowerPoint 2013 Skills",
+      "imageUrl": "/cert/24.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_biz_1",
+      "description": "Certificate for Business Analytics with Excel",
+      "imageUrl": "/cert/9.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_biz_2",
+      "description": "Certificate for Digital Marketing Fundamentals",
+      "imageUrl": "/cert/5.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_biz_3",
+      "description": "Certificate for Principles of Business",
+      "imageUrl": "/cert/27.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_biz_4",
+      "description": "Certificate for Business Model Basics",
+      "imageUrl": "/cert/28.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_biz_5",
+      "description": "Certificate for Design Thinking",
+      "imageUrl": "/cert/26.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_biz_6",
+      "description": "Certificate for Online Selling",
+      "imageUrl": "/cert/25.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_biz_7",
+      "description": "Certificate for Work Efficiency",
+      "imageUrl": "/cert/31.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_biz_8",
+      "description": "Certificate for SDG Strategy",
+      "imageUrl": "/cert/34.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_other_1",
+      "description": "Certificate for Smart Cities",
+      "imageUrl": "/cert/1.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_other_2",
+      "description": "Certificate for Effective Websites",
+      "imageUrl": "/cert/6.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_other_3",
+      "description": "Certificate for Strategic Planning",
+      "imageUrl": "/cert/23.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_other_4",
+      "description": "Certificate for Adobe Photoshop",
+      "imageUrl": "/cert/22.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_other_5",
+      "description": "Certificate for Stress Control",
+      "imageUrl": "/cert/14.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "cert_other_6",
+      "description": "Certificate for Go.Data",
+      "imageUrl": "/cert/17.jpg",
+      "imageHint": "certificate document"
+    },
+    {
+      "id": "book_python",
+      "description": "Cover for Python Basics for Beginners book",
+      "imageUrl": "/books/3.jpg",
+      "imageHint": "book cover"
+    },
+    {
+      "id": "book_sql",
+      "description": "Cover for SQL Databases book",
+      "imageUrl": "/books/4.jpg",
+      "imageHint": "book cover"
+    },
+    {
+      "id": "book_winforms",
+      "description": "Cover for Visual Programming - Windows Forms book",
+      "imageUrl": "/books/2.jpg",
+      "imageHint": "book"
+    },
+    {
+      "id": "book_csharp_console",
+      "description": "Cover for Learn Programming Basics - Console (C#) book",
+      "imageUrl": "/books/1.jpg",
+      "imageHint": "book"
+    },
+    {
+      "id": "gallery1",
+      "description": "Photo from a training session",
+      "imageUrl": "/trining/1.jpg",
+      "imageHint": "workshop presentation"
+    },
+    {
+      "id": "gallery2",
+      "description": "Photo from a training session",
+      "imageUrl": "/trining/5.jpg",
+      "imageHint": "people learning"
+    },
+    {
+      "id": "gallery3",
+      "description": "Photo from a training session",
+      "imageUrl": "/trining/3.jpg",
+      "imageHint": "coding workshop"
+    },
+    {
+      "id": "gallery4",
+      "description": "Photo from a training session",
+      "imageUrl": "/trining/6.jpg",
+      "imageHint": "speaker stage"
+    },
+    {
+      "id": "gallery5",
+      "description": "Photo from a training session",
+      "imageUrl": "/trining/2.jpg",
+      "imageHint": "group discussion"
+    },
+    {
+      "id": "gallery6",
+      "description": "Photo from a training session",
+      "imageUrl": "/trining/4.jpg",
+      "imageHint": "man teaching"
+    },
+    {
+      "id": "course_os",
+      "description": "Thumbnail for Ubuntu course",
+      "imageUrl": "/courses/c5.png",
+      "imageHint": "coding tutorial"
+    },
+    {
+      "id": "course_csharp",
+      "description": "Thumbnail for C# course",
+      "imageUrl": "/courses/c6.png",
+      "imageHint": "coding tutorial"
+    },
+    {
+      "id": "course_winforms",
+      "description": "Thumbnail for Windows Forms course",
+      "imageUrl": "/courses/c7.png",
+      "imageHint": "coding tutorial"
+    },
+    {
+      "id": "course_web",
+      "description": "Thumbnail for HTML/CSS course",
+      "imageUrl": "/courses/c2.png",
+      "imageHint": "coding tutorial"
+    },
+    {
+      "id": "course_sql",
+      "description": "Thumbnail for SQL course",
+      "imageUrl": "/courses/c3.png",
+      "imageHint": "coding tutorial"
+    },
+    {
+      "id": "course_misc",
+      "description": "Thumbnail for miscellaneous tutorials",
+      "imageUrl": "/courses/c4.png",
+      "imageHint": "tech tutorial"
+    },
+    {
+      "id": "channel_main",
+      "description": "Main image for the YouTube channel section",
+      "imageUrl": "/courses/c1.png",
+      "imageHint": "YouTube logo"
+    }
+  ]
+}

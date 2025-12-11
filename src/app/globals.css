@@ -1,0 +1,115 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 276 74% 5%;
+    --foreground: 240 20% 95%;
+
+    --card: 276 50% 10%;
+    --card-foreground: 240 20% 95%;
+
+    --popover: 276 50% 8%;
+    --popover-foreground: 240 20% 95%;
+
+    --primary: 199 100% 50%;
+    --primary-foreground: 199 100% 10%;
+
+    --secondary: 276 30% 15%;
+    --secondary-foreground: 240 20% 95%;
+
+    --muted: 276 30% 15%;
+    --muted-foreground: 240 5% 65%;
+
+    --accent: 191 100% 55%;
+    --accent-foreground: 191 100% 10%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 191 100% 55% / 0.2;
+    --input: 276 30% 15%;
+    --ring: 191 100% 55%;
+
+    --radius: 0.5rem;
+
+    --chart-1: 199 100% 50%;
+    --chart-2: 191 100% 55%;
+    --chart-3: 280 80% 60%;
+    --chart-4: 310 90% 60%;
+    --chart-5: 0 0% 98%;
+  }
+
+  .dark {
+    --background: 276 74% 5%;
+    --foreground: 240 20% 95%;
+
+    --card: 276 50% 10%;
+    --card-foreground: 240 20% 95%;
+
+    --popover: 276 50% 8%;
+    --popover-foreground: 240 20% 95%;
+
+    --primary: 199 100% 50%;
+    --primary-foreground: 199 100% 10%;
+
+    --secondary: 276 30% 15%;
+    --secondary-foreground: 240 20% 95%;
+
+    --muted: 276 30% 15%;
+    --muted-foreground: 240 5% 65%;
+
+    --accent: 191 100% 55%;
+    --accent-foreground: 191 100% 10%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 191 100% 55% / 0.2;
+    --input: 276 30% 15%;
+    --ring: 191 100% 55%;
+
+    --chart-1: 199 100% 50%;
+    --chart-2: 191 100% 55%;
+    --chart-3: 280 80% 60%;
+    --chart-4: 310 90% 60%;
+    --chart-5: 0 0% 98%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  ::selection {
+    @apply bg-primary/30 text-primary-foreground;
+  }
+}
+
+@layer utilities {
+  .text-glow {
+    text-shadow:
+      0 0 4px hsl(var(--accent)),
+      0 0 8px hsl(var(--accent)),
+      0 0 12px hsl(var(--primary));
+  }
+  .text-glow-primary {
+    text-shadow:
+      0 0 4px hsl(var(--primary)),
+      0 0 8px hsl(var(--primary));
+  }
+  .text-glow-purple {
+    text-shadow:
+      0 0 5px #a855f7,
+      0 0 10px #a855f7;
+  }
+
+  .h-screen-dynamic {
+    height: 100vh; /* Fallback for browsers that do not support dvh */
+    height: 100dvh;
+  }
+}
